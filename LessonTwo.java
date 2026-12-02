@@ -1,4 +1,5 @@
 import java.util.Locale;
+import java.util.Scanner;
 import java.util.UUID;
 
 public class LessonTwo {
@@ -36,6 +37,14 @@ surname = surname.toUpperCase(); //Makes it uppercase
     }
 
     static void main (String [] args) {
+Scanner keyboard = new Scanner(System.in); //պասիվ ա  հենց ծրագիրը սկսվի ինքը կարդում այն ինչ կատարվում ակլավյատուրայում։
+       // System.out.println("Entre a namber; ");
+        int a = keyboard.nextInt();
+        //System.out.println("num; ");
+        System.out.print("Enter the first number: ");
+        String number = keyboard.next();
+        System.out.println("Enter the second number: ");
+
 
      String name = "    Jon e    ";
         //System.out.println(name); // մեջտեղի պրաբելը չի հանում հանում ա միայն վերջինները
@@ -45,7 +54,7 @@ surname = surname.toUpperCase(); //Makes it uppercase
   //System.out.println(surname.substring(12)); // տալիս էս արժեք տպում է վերջը կամ սկիզբը
   //System.out.println(surname.indexOf("Yerevan")); // վերադարձնում է այն կետը որտեղից կսվում ա այդ բառը
 
-System.out.println(name.compareTo(surname));//դասավորում է այբենական կարգով
+//System.out.println(name.compareTo(surname));//դասավորում է այբենական կարգով
 
     }
 
