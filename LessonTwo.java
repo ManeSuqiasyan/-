@@ -114,7 +114,7 @@ public class LessonTwo {
         }
     }
 
-    public class Main {
+   class Main {
         public static void main(String[] args) {
             Animal a1 = new Dog();
             Animal a2 = new Cat();
@@ -149,6 +149,76 @@ class main {
     }
 }
 
+class Notification {
+    public void send(String message) {
+        System.out.println("Ընդհանուր ծանուցում․ " + message);
+    }
+}
 
+class EmailNotification extends Notification {
+    @Override
+    public void send(String message) {
+        System.out.println("Ուղարկվում է Email․ " + message);
+    }
+}
 
+ class NotificationDemo {
+public static void main(String[] args) {
+        Notification n = new EmailNotification();
+        n.send("Հաշիվը թարմացվել է"); // Կանչվում է EmailNotification-ի տարբերակը
+    }
+}
+
+abstract class Shape {
+    String color;
+
+    Shape(String color) {
+        this.color = color;
+    }
+
+    abstract double getArea(); // Պարտադիր իրականացվում է ժառանգում
+
+    void printColor() {
+        System.out.println("Գույնը՝ " + color);
+        interface Playable {
+            void play();
+        }
+
+        class MusicPlayer implements Playable {
+            @Override
+            public void play() {
+                System.out.println("Նվագարկվում է երաժշտություն");
+            }
+        }
+
+    }
+}
+class Example {
+    public static void checkAge(int age) throws IllegalArgumentException {
+        if (age < 0) {
+            throw new IllegalArgumentException("Տարիքը չի կարող լինել բացասական");
+        }
+    }
+
+    public static void main(String[] args) {
+        try {
+            checkAge(-5);
+        } catch (IllegalArgumentException e) {
+            System.out.println("Սխալ՝ " + e.getMessage());
+        } finally {
+            System.out.println("Ստուգումն ավարտվեց");
+        }
+        String expectedTitle = "Example Domain";
+        String actualTitle = "Example Domain";
+
+        assert actualTitle.equals(expectedTitle) : "Էջի վերնագիրը չի համընկնում";
+
+    }
+}
+//<dependency>
+//    <groupId>org.junit.jupiter</groupId>
+//    <artifactId>junit-jupiter</artifactId>
+//    <version>5.11.0</version>
+//    <scope>test</scope>
+//</dependency>
 
